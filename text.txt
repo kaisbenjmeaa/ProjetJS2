@@ -1,0 +1,90 @@
+function reverse(a){
+   var rev = ""
+   for (var i = a.length - 1; i >= 0; i--) {
+     rev = rev + a[i]
+
+   }
+   return rev
+ }
+ 
+
+ console.log(reverse("mahmoud"))
+
+
+function longueur (str){
+
+  return str.length
+
+
+
+}
+console.log(longueur("adel"))
+
+
+
+
+function UpStart(str){
+ var a = str[0].toUpperCase()
+
+  for (var i = 1; i < str.length; i++) {
+    if (str[i - 1] == " ") {
+      a = a + str[i].toUpperCase()
+    } else {
+      a = a + str[i]
+    }
+  }
+
+  return a
+}
+
+
+console.log(UpStart('hello my friend aziz'))
+
+
+function MinMaxTab(arr){
+  var min = arr[0]
+  var max = arr[0]
+
+  for(var i = 0; i< arr.length; i++){
+    if(min > arr[i]){
+      min = arr[i]
+    }
+
+    if(max < arr[i]){
+      max = arr[i]
+    }
+  }
+
+  return [min, max]
+}
+
+
+function isPrime(num){
+  var cd = 0
+
+  for (var i = 1; i <= num; i++) {
+    if (num % i == 0) {
+      cd++
+    }
+  }
+
+  if (cd <= 2) {
+    return "Prime"
+  } else {
+    return "Not Prime"
+  }
+}
+
+console.log(isPrime(5))
+
+function factoriel(n){
+  var fact = 1
+
+  for(var i = 1; i<= n; i ++){
+    fact = fact * i
+  }
+
+  return fact
+}
+
+console.log(factoriel(3))
